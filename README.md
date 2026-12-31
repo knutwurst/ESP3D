@@ -19,5 +19,10 @@ The web interface files are present in data directory but UI has it's own reposi
 * Note for ESP8266 1MB flash : FW is now too big will all features you need to chose strip the FW and select only some features, also WebUI is now also too big for full multilanguage support to fit the 128K SPIFFS so please use pack with limited language (en +another) https://github.com/luc-github/ESP3D-WEBUI/tree/2.1/languages
 
 
-### If you like what I do you can buy me a coffee*: [![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://paypal.me/oliverkoester)
-<sub>*Any amount helps, even a small one. Your support shows me that people use this project and motivates me to keep developing it.<sub>
+### If you like what I do you can buy me a coffee*:
+
+<p align="center">
+  <a href="https://ko-fi.com/knutwurst"><img src="https://img.shields.io/badge/Buy%20me%20a%20coffee-on%20Ko--fi-00BFA5?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Support me on Ko-fi" width="380"></a>
+</p>
+
+<sub>*Any amount helps, even a small one. Your support shows me that people use this project and motivates me to keep developing it.</sub>
